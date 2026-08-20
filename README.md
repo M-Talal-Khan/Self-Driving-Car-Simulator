@@ -120,8 +120,8 @@ This project uses **Python 3.7** with **TensorFlow 1.15** and **Keras 2.2.4**. F
 
 ```bash
 # Clone this repository
-git clone https://github.com/<your-username>/self-driving-car-simulator.git
-cd self-driving-car-simulator
+git clone https://github.com/M-Talal-Khan/Self-Driving-Car-Simulator.git
+cd Self-Driving-Car-Simulator
 
 # Create the conda environment
 conda env create -f environment.yml
