@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+env/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+
+# Simulator files (too large for GitHub — download separately)
+Default Windows desktop 64-bit.exe
+Default Windows desktop 64-bit_Data/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Conda
+*.conda
